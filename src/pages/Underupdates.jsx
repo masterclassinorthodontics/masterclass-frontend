@@ -28,7 +28,9 @@ const UnderUpdates = () => {
                         margin: 0,
                     }}
                 >
-                THE WEBSITE IS UNDERGOING <br /> RENOVATION AND UPDATES
+                THE WEBSITE IS UNDERGOING <br /> RENOVATION AND UPDATES... <br/> <br/>
+                WE ARE COMING BACK SHORTLY <br/> <br/>
+                STAY TUNED
                 </h1>
             </div>
         </>
