@@ -6,7 +6,7 @@ const UnderUpdates = () => {
     return (
         <>
             <Helmet>
-                <title>Under Updates | Masterclass in Orthodontics</title>
+                <title>Masterclass in Orthodontics</title>
                 <meta name="robots" content="noindex, nofollow" />
             </Helmet>
 
@@ -28,7 +28,7 @@ const UnderUpdates = () => {
                         margin: 0,
                     }}
                 >
-                    The Website is Under Updates
+                THE WEBSITE IS UNDERGOING <br /> RENOVATION AND UPDATES
                 </h1>
             </div>
         </>
