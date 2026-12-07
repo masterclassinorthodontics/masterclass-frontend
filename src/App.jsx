@@ -19,46 +19,46 @@ const LoadingFallback = () => (
 )
 
 // Lazy load all page components
-// const Home = lazy(() => import('./pages/Home'))
-// const GallerySection = lazy(() => import('./pages/Gallery'))
-// const FAQmainSection = lazy(() => import('./pages/FAQ'))
-// const BlogSection = lazy(() => import('./pages/Blog'))
-// const ContactpageSection = lazy(() => import('./pages/Contact'))
-// const Foreword = lazy(() => import('./pages/Foreword'))
-// const EnrollmentForm = lazy(() => import('./pages/Applyformasterclass-form'))
-// const Insticollabsection = lazy(() => import('./pages/Instituition-collaboration'))
-// const PasswordLogin = lazy(() => import('./pages/password-form'))
-// const FacultySection = lazy(() => import('./pages/Facultysection'))
-// const AcademicCurriculumsection = lazy(() => import('./pages/Academic-curriculum'))
-// const TradePlatformSection = lazy(() => import('./pages/Trade-collab'))
-// const FinancialdetailForm = lazy(() => import('./pages/Financial-detailsform'))
-// const ZoomSection = lazy(() => import('./pages/Zoom-meeting'))
-// const Refundpolicysection = lazy(() => import('./pages/Refundpolicy'))
-// const PrivacyPolicySection = lazy(() => import('./pages/PrivacyPolicy'))
-// const ShippingDeliverysection = lazy(() => import('./pages/Shipping-Delivery'))
-// const TermsConditions = lazy(() => import('./pages/Termscondition'))
-// const MoreBlogsection = lazy(() => import('./pages/Blogmore'))
-// const RegistrationType = lazy(() => import('./pages/Registerpage'))
-// const CourseARegistration = lazy(() => import('./pages/CourseAregistration'))
-// const CourseBRegistration = lazy(() => import('./pages/CourseBregistration'))
-// const CourseABRegistration = lazy(() => import('./pages/CourseABregistration'))
-// const Invoice = lazy(() => import('./callpages/invoice'))
-// const BangGallerySection = lazy(() => import('./pages/Bangalore-Gallery'))
-// const DelhiGallerySection = lazy(() => import('./pages/Delhi-Gallery'))
-// const PaymentSuccess = lazy(() => import('./callpages/payment-success'))
-// const MasterclassUniversityProgram = lazy(() => import('./sub-pages/Masterclass-university-program-components/university'))
-// const MasterclassFaculty = lazy(() => import('./pages/Masterclass-faculty'))
-// const TradeForm = lazy(() => import('./pages/Trade-page'))  
-// const About = lazy(()=>import('./pages/About'))
-// const Subscriptionone = lazy(()=>import('./pages/Subscription-onemonth'))
-// const Subscriptionindividual = lazy(()=>import('./pages/subscription-individual'))
-// const Subscriptionthree = lazy(()=>import('./pages/Subscription-threemonth'))
-// const Subscriptionsix = lazy(()=>import('./pages/Subscription-sixmonth'))
-// const Subscriptiontwelve = lazy(()=>import('./pages/Subscription-twelvemonth'))
-// const Masterclassaward = lazy(()=> import('./pages/Masterclass-Awards'))
-// const Paymentsuccess = lazy(()=>import('./pages/Payment-sucess'))
-// const SparkparticipationForm = lazy(()=>import('./pages/Sparkparticipation-form'))
-// const Sparkthanks = lazy(()=>import('./pages/Spark-thanks'))
+const Home = lazy(() => import('./pages/Home'))
+const GallerySection = lazy(() => import('./pages/Gallery'))
+const FAQmainSection = lazy(() => import('./pages/FAQ'))
+const BlogSection = lazy(() => import('./pages/Blog'))
+const ContactpageSection = lazy(() => import('./pages/Contact'))
+const Foreword = lazy(() => import('./pages/Foreword'))
+const EnrollmentForm = lazy(() => import('./pages/Applyformasterclass-form'))
+const Insticollabsection = lazy(() => import('./pages/Instituition-collaboration'))
+const PasswordLogin = lazy(() => import('./pages/password-form'))
+const FacultySection = lazy(() => import('./pages/Facultysection'))
+const AcademicCurriculumsection = lazy(() => import('./pages/Academic-curriculum'))
+const TradePlatformSection = lazy(() => import('./pages/Trade-collab'))
+const FinancialdetailForm = lazy(() => import('./pages/Financial-detailsform'))
+const ZoomSection = lazy(() => import('./pages/Zoom-meeting'))
+const Refundpolicysection = lazy(() => import('./pages/Refundpolicy'))
+const PrivacyPolicySection = lazy(() => import('./pages/PrivacyPolicy'))
+const ShippingDeliverysection = lazy(() => import('./pages/Shipping-Delivery'))
+const TermsConditions = lazy(() => import('./pages/Termscondition'))
+const MoreBlogsection = lazy(() => import('./pages/Blogmore'))
+const RegistrationType = lazy(() => import('./pages/Registerpage'))
+const CourseARegistration = lazy(() => import('./pages/CourseAregistration'))
+const CourseBRegistration = lazy(() => import('./pages/CourseBregistration'))
+const CourseABRegistration = lazy(() => import('./pages/CourseABregistration'))
+const Invoice = lazy(() => import('./callpages/invoice'))
+const BangGallerySection = lazy(() => import('./pages/Bangalore-Gallery'))
+const DelhiGallerySection = lazy(() => import('./pages/Delhi-Gallery'))
+const PaymentSuccess = lazy(() => import('./callpages/payment-success'))
+const MasterclassUniversityProgram = lazy(() => import('./sub-pages/Masterclass-university-program-components/university'))
+const MasterclassFaculty = lazy(() => import('./pages/Masterclass-faculty'))
+const TradeForm = lazy(() => import('./pages/Trade-page'))  
+const About = lazy(()=>import('./pages/About'))
+const Subscriptionone = lazy(()=>import('./pages/Subscription-onemonth'))
+const Subscriptionindividual = lazy(()=>import('./pages/subscription-individual'))
+const Subscriptionthree = lazy(()=>import('./pages/Subscription-threemonth'))
+const Subscriptionsix = lazy(()=>import('./pages/Subscription-sixmonth'))
+const Subscriptiontwelve = lazy(()=>import('./pages/Subscription-twelvemonth'))
+const Masterclassaward = lazy(()=> import('./pages/Masterclass-Awards'))
+const Paymentsuccess = lazy(()=>import('./pages/Payment-sucess'))
+const SparkparticipationForm = lazy(()=>import('./pages/Sparkparticipation-form'))
+const Sparkthanks = lazy(()=>import('./pages/Spark-thanks'))
 
 function App() {
   const [count, setCount] = useState(0)
@@ -69,9 +69,9 @@ function App() {
       <ScrollToTop/>
       <Suspense fallback={<LoadingFallback />}>
         <Routes>
-          <Route path='/' element={<UnderUpdates/>}/>
-          <Route path='*' element={<UnderUpdates/>}/>
-          {/* <Route path='/' element={<Home/>}/>
+          {/* <Route path='/' element={<UnderUpdates/>}/>
+          <Route path='*' element={<UnderUpdates/>}/> */}
+          <Route path='/' element={<Home/>}/>
           <Route
           path='/masterclass-university-program'
           element={<MasterclassUniversityProgram/>}
@@ -113,7 +113,7 @@ function App() {
           <Route path='/masterclass-awards' element={<Masterclassaward/>}/>
           <Route path='/payment-success' element={<Paymentsuccess/>}/>
           <Route path='/spark-participation-form' element={<SparkparticipationForm/>}/>
-          <Route path='/spark-thanks' element={<Sparkthanks/>}/> */}
+          <Route path='/spark-thanks' element={<Sparkthanks/>}/>
         </Routes>
       </Suspense>
     </div>
