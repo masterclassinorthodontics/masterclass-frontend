@@ -184,6 +184,10 @@ export default function ZoomSection() {
       password:"MUPIND12",
       link:"https://us06web.zoom.us/j/88398956327?pwd=jZiZy8U8dbf75Wd2uPHa6daFHuPJyX.1",
     },
+    "dr.hrdave@gmail.com":{
+      password:"MUPIND12",
+      link:"https://us06web.zoom.us/j/88398956327?pwd=jZiZy8U8dbf75Wd2uPHa6daFHuPJyX.1",
+    },
     "ankitshshi270@gmail.com":{
       password:"MUPIND1",
       link:"https://us06web.zoom.us/j/88398956327?pwd=jZiZy8U8dbf75Wd2uPHa6daFHuPJyX.1",
