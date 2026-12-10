@@ -242,7 +242,7 @@ export default function ZoomSection() {
     },
     "devanshiyadav@gmail.com":{
       password:"MUPIND6",
-      link:"https://us06web.zoom.us/j/88398956327?pwd=jZiZy8U8dbf75Wd2uPHa6daFHuPJyX.1"
+      link:"https://us06web.zoom.us/j/88398956327?pwd=jZiZy8U8dbf75Wd2uPHa6daFHuPJyX.1",
     },
     "RUPAM": {
       password: "RUPAM",
