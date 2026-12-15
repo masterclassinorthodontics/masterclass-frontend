@@ -188,14 +188,6 @@ export default function ZoomSection() {
       password:"MUPIND12",
       link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1",
     },
-    "ankitshshi270@gmail.com":{
-      password:"MUPIND1",
-      link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1",
-    },
-    "ajma.aishaali@gmail.com":{
-      password:"MUPIND1",
-      link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1",
-    },
     "tanud3@gmail.com":{
       password:"MUPIND1",
       link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1",
@@ -216,15 +208,11 @@ export default function ZoomSection() {
       password:"MUPIND1",
       link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1",
     },
-    "aivinkc4@gmail.com":{
-      password:"MUPIND1",
-      link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1",
-    },
     "doctorpartha@gmail.com":{
       password:"MUPIND1",
       link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1",
     },
-    "almas0270@gmail.com":{
+    "jairaj.vani26@gmail.com":{
       password:"MUPIND1",
       link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1",
     },
