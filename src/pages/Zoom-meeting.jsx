@@ -35,93 +35,93 @@ export default function ZoomSection() {
       link: "https://us06web.zoom.us/j/83092026577",
     },
     "ortho@mrids.edu.in": {
-      password: "MUPINS62",
+      password: "MUPINS63",
       link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1",
     },
-    "orthodontics@svdentalcollege.com": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+    "orthodontics@svdentalcollege.com": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
     
-    "drbejoy@macity.edu.in": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+    "drbejoy@macity.edu.in": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
     
-    "orthohod@mrdcw.edu.in": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+    "orthohod@mrdcw.edu.in": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
     
-    "orthodonticssbbdc@gmail.com": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+    "orthodonticssbbdc@gmail.com": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
     
-    "ortho@sbdch.ac.in": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+    "ortho@sbdch.ac.in": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
     
-    "manishbajracharya@gmail.com": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+    "manishbajracharya@gmail.com": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
     
-    "amitabhkallury@gmail.com": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+    "amitabhkallury@gmail.com": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
     
-    "mardcortho@gmail.com": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+    "mardcortho@gmail.com": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
     
-    "abraham2022.r@gmail.com": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+    "abraham2022.r@gmail.com": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
     
-    "drprasad@albadardentalcollege.org": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+    "drprasad@albadardentalcollege.org": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
     
-    "ternaorthodontics@gmail.com": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+    "ternaorthodontics@gmail.com": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
     
-    "maniar09@gmail.com": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+    "maniar09@gmail.com": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
     
-    "teamorthosmilesculptors.ndch@gmail.com": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+    "teamorthosmilesculptors.ndch@gmail.com": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
     
-    "orthodonticsrddcrc@gmail.com": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+    "orthodonticsrddcrc@gmail.com": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
     
-    "muraliksdh@yahoo.com": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+    "muraliksdh@yahoo.com": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
     
-    "orthvasu@gmail.com": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+    "orthvasu@gmail.com": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
     
-      "orthosuryakantadas@gmail.com": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" }, 
+      "orthosuryakantadas@gmail.com": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" }, 
       
-      "laxmikanthsm2@gmail.com": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+      "laxmikanthsm2@gmail.com": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
       
-      "atportho@gmail.com": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+      "atportho@gmail.com": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
       
-      "sbdcprincipal@gmail.com": { password: "MUPINS62", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
+      "sbdcprincipal@gmail.com": { password: "MUPINS63", link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1" },
       
-      "hod.orthod.ktr.dental@srmist.edu.in":{ password: "MUPINS62", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"
+      "hod.orthod.ktr.dental@srmist.edu.in":{ password: "MUPINS63", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"
       },
 
-      "drpani99@gmail.com":{ password: "MUPINS62", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
+      "drpani99@gmail.com":{ password: "MUPINS63", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
 
-      "pritammohanty@soa.ac.in":{ password: "MUPINS62", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
+      "pritammohanty@soa.ac.in":{ password: "MUPINS63", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
 
-      "hod.orthodontics@djdentalcollege.com":{password: "MUPINS62", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
+      "hod.orthodontics@djdentalcollege.com":{password: "MUPINS63", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
 
-      "drnagmode77@gmail.com":{password: "MUPINS62", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
+      "drnagmode77@gmail.com":{password: "MUPINS63", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
 
-      "drbinuortho@gmail.com":{password: "MUPINS62", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
+      "drbinuortho@gmail.com":{password: "MUPINS63", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
 
-      "drgurkeeratsingh@gmail.com":{password: "MUPINS62", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
+      "drgurkeeratsingh@gmail.com":{password: "MUPINS63", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
 
-      "drpradeepraghav@gmail.com":{password: "MUPINS62", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
+      "drpradeepraghav@gmail.com":{password: "MUPINS63", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
 
-      "drprabhakar84@gmail.com":{password: "MUPINS62", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
+      "drprabhakar84@gmail.com":{password: "MUPINS63", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
 
-      "neetunambi@gmail.com":{password: "MUPINS62", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
+      "neetunambi@gmail.com":{password: "MUPINS63", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
 
-      "drumeshparajuli@gmail.com":{password: "MUPINS62", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
+      "drumeshparajuli@gmail.com":{password: "MUPINS63", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
 
-      "21.hegde@gmail.com":{password: "MUPINS62", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
+      "21.hegde@gmail.com":{password: "MUPINS63", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
 
-      "orthodontics@svdcpondy.ac.in":{password: "MUPINS62", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
+      "orthodontics@svdcpondy.ac.in":{password: "MUPINS63", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
 
-      "drtushargpatil@gmail.com":{password: "MUPINS62", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
+      "drtushargpatil@gmail.com":{password: "MUPINS63", link:"https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1"},
     
     "INST019": { password: "MUPINS19", link: "https://us05web.zoom.us/j/19191919191" },
     "INST020": { password: "MUPINS19", link: "https://us05web.zoom.us/j/20202020202" }
   };
 
   const individualUsers = {
-    "renushinde21@gmail.com": {
-      password: "MUPIND62",
+    "orthocanada@yahoo.ca": {
+      password: "MUPIND63",
       link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1",
     },
-    "doc4braces@yahoo.com": {
-      password: "MUPIND62",
+    "mail@drtapasya.com": {
+      password: "MUPIND63",
       link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1",
     },
-    "dr.harshvardhans@gmail.com": {
-      password: "MUPIND62",
+    "drgurkeeratsingh@gmail.com": {
+      password: "MUPIND63",
       link: "https://us06web.zoom.us/j/87160409821?pwd=W6yBiBIXAsHed3AjzH3ioL7EKwHTZc.1",
     },
     "sajithmathew@hotmail.com":{
