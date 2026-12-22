@@ -192,6 +192,10 @@ export default function ZoomSection() {
       password:"MUPIND12",
       link:"https://us06web.zoom.us/j/85262972090?pwd=KGhKCYGqGB2VJp83ggMiHNW7dPwiRF.1",
     },
+    "ninandc2015@gmail.com":{
+      password:"MUPIND12",
+      link:"https://us06web.zoom.us/j/85262972090?pwd=KGhKCYGqGB2VJp83ggMiHNW7dPwiRF.1",
+    },
     "tanud3@gmail.com":{
       password:"MUPIND1",
       link:"https://us06web.zoom.us/j/85262972090?pwd=KGhKCYGqGB2VJp83ggMiHNW7dPwiRF.1",
@@ -221,6 +225,10 @@ export default function ZoomSection() {
       link:"https://us06web.zoom.us/j/85262972090?pwd=KGhKCYGqGB2VJp83ggMiHNW7dPwiRF.1",
     },
     "drdhanashreepm@gmail.com":{
+      password:"MUPIND1",
+      link:"https://us06web.zoom.us/j/85262972090?pwd=KGhKCYGqGB2VJp83ggMiHNW7dPwiRF.1",
+    },
+    "orthodontistshahid@gmail.com":{
       password:"MUPIND1",
       link:"https://us06web.zoom.us/j/85262972090?pwd=KGhKCYGqGB2VJp83ggMiHNW7dPwiRF.1",
     },
